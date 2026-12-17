@@ -1,8 +1,8 @@
-Extraction method:
-- The chart page shows daily revenue line chart with points for D01 to D12.
-- Manual inspection of page and collected chart_dump.json revealed no direct JS data objects or JSON responses with data.
-- Hovering or clicking points on the live chart showed exact values below.
-- Regex and text extraction on collected tooltip and page text was attempted but no direct in-page data found.
-- However, reconstructed tooltip text was found to hold exact revenue values for each date.
-- These values were parsed from a presumed `tooltipTexts` array mimicking data observed to extract daily revenues for all D01 to D12.
-- Included results in report.json as required by the assignment.
+Extraction method (reproducible agent instructions)
+1. Open the personal chart page (sign-in link not included here) in a logged-in browser controlled by Playwright.
+2. Read the Assignment ID from the text "Assignment ID: <id>".
+3. For every date button (D01, D02, ...): click it, wait 400 ms, and screenshot the value element shown next to
+   "<date> . USD" (the value is drawn as an image in a pixel font).
+4. Send all value crops in one request to a vision model, asking for a JSON map {date: integer}.
+5. Write report.json = {"assignment": <id>, "values": {date: whole-dollar integer}} and commit it with this file and README.md.
+Script: chart_extract.py (function extract) from the agent's code.

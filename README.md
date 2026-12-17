@@ -1,1 +1,3 @@
-This report extracts the exact revenue values from the confidential revenue observatory chart by parsing tooltip text data available in the collected chart dump. The assignment ID and all daily revenue values for D01 to D12 are included as whole-dollar integers.
+# GA6 night chart report
+
+Values read from the interactive chart's date buttons.
