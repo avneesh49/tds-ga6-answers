@@ -1,8 +1,12 @@
-Extraction method (reproducible agent instructions)
-1. Open the personal chart page (sign-in link not included here) in a logged-in browser controlled by Playwright.
-2. Read the Assignment ID from the text "Assignment ID: <id>".
-3. For every date button (D01, D02, ...): click it, wait 400 ms, and screenshot the value element shown next to
-   "<date> . USD" (the value is drawn as an image in a pixel font).
-4. Send all value crops in one request to a vision model, asking for a JSON map {date: integer}.
-5. Write report.json = {"assignment": <id>, "values": {date: whole-dollar integer}} and commit it with this file and README.md.
-Script: chart_extract.py (function extract) from the agent's code.
+D01 USD 88626
+D02 USD 22772
+D03 USD 47840
+D04 USD 36160
+D05 USD 18106
+D06 USD 87601
+D07 USD 70132
+D08 USD 68127
+D09 USD 12109
+D10 USD 74639
+D11 USD 89811
+D12 USD 15460
